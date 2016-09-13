@@ -20,7 +20,7 @@
 
 ![](http://pix.slic.it/p/7b8)
 
-```
+```css
 .layout {
     ul.items li {
         height: 50px !important;
