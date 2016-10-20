@@ -37,3 +37,19 @@
     }
 }
 ```
+
+### Hide header menu (for single page apps)
+
+```css
+.has-header {
+    top: 0px !important;
+}
+
+.platform-ios.platform-cordova:not(.fullscreen) .has-header {
+    top: 20px !important;
+}
+
+ion-nav-bar {
+    display: none;
+}
+```
